@@ -30,6 +30,13 @@ export const projects = [
     url: `${github}/RouterLLM`,
   },
   {
+    title: 'Research Agent',
+    description:
+      'Research agent for cited reports. Enter a topic and it searches the web and local files, then returns a report with citations and the quote behind each finding. Claims are checked against their sources, and weak evidence triggers a new search. ',
+    stack: 'Python · LangGraph · RAG · Qdrant · Sentence Transformers · DeBERTa · Ollama · FastAPI · React',
+    url: `${github}/Research-Agent`,
+  },
+  {
     title: 'Specter - Malware Detector',
     description:
       ' Static malware detector for Windows executables. Upload a PE file and Spectre returns a verdict, a risk level and the feature values, the MITRE ATT&CK techniques it most resembles, and an optional written threat report. The file is parsed, never executed.',
